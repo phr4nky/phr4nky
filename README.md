@@ -26,6 +26,14 @@ I build software, I break software, and I try to stay calm while doing both. �
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Security](https://img.shields.io/badge/Security-Research-red?style=flat-square&logo=hackaday&logoColor=white)
 
+## ☸️ Off the keyboard
+
+Trying to write code with the same mindset as meditation: attention, patience, and letting go of what doesn't serve.
+
+When I'm not at the keyboard: golfing ⛳, swimming 🏊, running 🏃, reading 📚, and time with my family ❤️.
+
+> *"You only lose what you cling to."* - legacy code included.
+
 ## 🔐 Security
 
 Responsible disclosure only. If I found something in your stack, you'll hear it from me first - not from the news.
@@ -34,14 +42,6 @@ Published advisories:
 
 - **[thymianofficial/thymian](https://github.com/thymianofficial/thymian)** - [GHSA-w6vc-hxc8-68g7](https://github.com/thymianofficial/thymian/security/advisories/GHSA-w6vc-hxc8-68g7) (high): the WebSocket proxy plugin did not enforce its per-plugin token and listened on all interfaces without an Origin check
 - **[ba-itsys/keycloak-extension-bundid](https://github.com/ba-itsys/keycloak-extension-bundid)** - [GHSA-3r3j-mx23-j5jj](https://github.com/ba-itsys/keycloak-extension-bundid/security/advisories/GHSA-3r3j-mx23-j5jj) (low): a race condition in `BundIdProtocolMapper` leaked identity claims across users
-
-## ☸️ Off the keyboard
-
-Trying to write code with the same mindset as meditation: attention, patience, and letting go of what doesn't serve.
-
-When I'm not at the keyboard: golfing ⛳, swimming 🏊, running 🏃, reading 📚, and time with my family ❤️.
-
-> *"You only lose what you cling to."* - legacy code included.
 
 ## 🤝 Open source contributions
 
