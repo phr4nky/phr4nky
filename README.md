@@ -27,6 +27,7 @@ I build software, I break software, and I try to stay calm while doing both. �
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![AI](https://img.shields.io/badge/AI-8A2BE2?style=flat-square)
 ![Security](https://img.shields.io/badge/Security-Research-red?style=flat-square&logo=hackaday&logoColor=white)
 
 ## ☸️ Off the keyboard
