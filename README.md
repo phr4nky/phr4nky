@@ -73,5 +73,7 @@ Merged upstream:
 - **[meta/buck2](https://github.com/meta/buck2)** - [skip empty `PYTHONWARNINGS` entries in the inplace launcher](https://github.com/meta/buck2/pull/1667)
 - **[meta/buck2](https://github.com/meta/buck2)** - [keep a failed subtest's status when a later skip is reported](https://github.com/meta/buck2/pull/1658)
 - **[meta/buck2](https://github.com/meta/buck2)** - [write `Metadata-Version` in wheel `METADATA`](https://github.com/meta/buck2/pull/1668)
+- **[meta/buck2](https://github.com/meta/buck2)** - [extract `exploded_zip` files that are in a read-only directory](https://github.com/meta/buck2/pull/1672)
+- **[meta/buck2](https://github.com/meta/buck2)** - [extract `exploded_zip` symlinks whose directory has no entry](https://github.com/meta/buck2/pull/1673)
 - **[rust-lang/cargo](https://github.com/rust-lang/cargo)** - [don't double count hardlinks when actually cleaning](https://github.com/rust-lang/cargo/pull/17805)
 - **[rust-lang/cargo](https://github.com/rust-lang/cargo)** - [skip a UTF-8 BOM before parsing the frontmatter of a cargo script](https://github.com/rust-lang/cargo/pull/17806)
