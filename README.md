@@ -47,7 +47,7 @@ Published advisories:
 - **[thymianofficial/thymian](https://github.com/thymianofficial/thymian)** - [GHSA-w6vc-hxc8-68g7](https://github.com/thymianofficial/thymian/security/advisories/GHSA-w6vc-hxc8-68g7) (high): the WebSocket proxy plugin did not enforce its per-plugin token and listened on all interfaces without an Origin check
 - **[ba-itsys/keycloak-extension-bundid](https://github.com/ba-itsys/keycloak-extension-bundid)** - [GHSA-3r3j-mx23-j5jj](https://github.com/ba-itsys/keycloak-extension-bundid/security/advisories/GHSA-3r3j-mx23-j5jj) (low): a race condition in `BundIdProtocolMapper` leaked identity claims across users
 
-## 🤝 Open source contributions
+## 🤝 Open source contributions 2026
 
 Merged upstream:
 
@@ -57,6 +57,12 @@ Merged upstream:
 - **[quarkusio/quarkus](https://github.com/quarkusio/quarkus)** - [continue a Qute `#if` condition after an `&&` short-circuit](https://github.com/quarkusio/quarkus/pull/58416)
 - **[eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt)** - [fix `verifier_info` handling in the JWS header of multi-signed DC API requests](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/534)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep streamed numbered lists and paragraphs whole while content is still arriving](https://github.com/coralogix/ng-native/pull/1895)
+- **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [give each markdown block a key of its own when blocks change](https://github.com/coralogix/ng-native/pull/2019)
+- **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep a `light-dark()` rule's place in the cascade](https://github.com/coralogix/ng-native/pull/2021)
+- **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [copy presented pages again after the routes are reset](https://github.com/coralogix/ng-native/pull/2023)
+- **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep AsyncStorage data on the desktop when the file or a merged value cannot be read](https://github.com/coralogix/ng-native/pull/2024)
+- **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [cache an expo-image response only once it decodes as an image on macOS](https://github.com/coralogix/ng-native/pull/2025)
+- **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [take kept update assets in a loop rather than by recursion](https://github.com/coralogix/ng-native/pull/2026)
 - **[meta/buck2](https://github.com/meta/buck2)** - [pass non-diagnostic JSON on rustc's stderr through](https://github.com/meta/buck2/pull/1661)
 - **[meta/buck2](https://github.com/meta/buck2)** - [keep build script stdout that is not UTF-8 or comes before a failure](https://github.com/meta/buck2/pull/1662)
 - **[meta/buck2](https://github.com/meta/buck2)** - [pass `-Cunsafe-allow-abi-mismatch` to build scripts only with a sanitizer](https://github.com/meta/buck2/pull/1670)
