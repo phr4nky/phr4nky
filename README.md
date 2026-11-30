@@ -59,6 +59,7 @@ Merged upstream:
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep streamed numbered lists and paragraphs whole while content is still arriving](https://github.com/coralogix/ng-native/pull/1895)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [give each markdown block a key of its own when blocks change](https://github.com/coralogix/ng-native/pull/2019)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep a `light-dark()` rule's place in the cascade](https://github.com/coralogix/ng-native/pull/2021)
+- **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [give the routes above a presented page their own params](https://github.com/coralogix/ng-native/pull/2022)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [copy presented pages again after the routes are reset](https://github.com/coralogix/ng-native/pull/2023)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep AsyncStorage data on the desktop when the file or a merged value cannot be read](https://github.com/coralogix/ng-native/pull/2024)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [cache an expo-image response only once it decodes as an image on macOS](https://github.com/coralogix/ng-native/pull/2025)
