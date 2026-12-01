@@ -52,6 +52,7 @@ Published advisories:
 Merged upstream:
 
 - **[angular/angular](https://github.com/angular/angular)** - [use the custom Sanitizer for URLs in i18n attributes](https://github.com/angular/angular/pull/72035)
+- **[angular/angular](https://github.com/angular/angular)** - [normalize the exponent when rounding carries in exponential notation](https://github.com/angular/angular/pull/72044)
 - **[ruby/ruby](https://github.com/ruby/ruby)** - [reject non-Regexp classes for user class Regexp in `Marshal.load`](https://github.com/ruby/ruby/pull/19865)
 - **[ruby/ruby](https://github.com/ruby/ruby)** - [range-check rlimit values before fork](https://github.com/ruby/ruby/pull/19867)
 - **[quarkusio/quarkus](https://github.com/quarkusio/quarkus)** - [continue a Qute `#if` condition after an `&&` short-circuit](https://github.com/quarkusio/quarkus/pull/58416)
