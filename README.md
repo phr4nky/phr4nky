@@ -57,6 +57,7 @@ Merged upstream:
 - **[ruby/ruby](https://github.com/ruby/ruby)** - [range-check rlimit values before fork](https://github.com/ruby/ruby/pull/19867)
 - **[quarkusio/quarkus](https://github.com/quarkusio/quarkus)** - [continue a Qute `#if` condition after an `&&` short-circuit](https://github.com/quarkusio/quarkus/pull/58416)
 - **[eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt)** - [fix `verifier_info` handling in the JWS header of multi-signed DC API requests](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/534)
+- **[eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt)** - [fix client prefix matching in multi-signed DC API requests](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/538)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep streamed numbered lists and paragraphs whole while content is still arriving](https://github.com/coralogix/ng-native/pull/1895)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [give each markdown block a key of its own when blocks change](https://github.com/coralogix/ng-native/pull/2019)
 - **[coralogix/ng-native](https://github.com/coralogix/ng-native)** - [keep a `light-dark()` rule's place in the cascade](https://github.com/coralogix/ng-native/pull/2021)
