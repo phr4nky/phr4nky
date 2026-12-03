@@ -1,22 +1,19 @@
 <p align="center">
-  <img src="assets/phr4nky-logo.jpg" alt="phr4nky" width="640">
+  <img src="assets/phr4nky-logo.png" alt="phr4nky" width="640">
 </p>
 
-# Hey, I'm Frank Kuhn 👋
+# Hey, I'm Frank "phr4nky" Kuhn 👋
 
 I build software, I break software, and I try to stay calm while doing both. 🧘
 
-🌐 Homepage: **[www.p4ck3tz.com](https://www.p4ck3tz.com)**
-
-📫 Reach me: **g0t@p4ck3tz.com**
+🌐 Homepage: **[www.p4ck3tz.com](https://www.p4ck3tz.com)** | 📫 Reach me: **g0t@p4ck3tz.com**
 
 ---
 
 ## 🛠️ What I do
 
-- 🚀 **Founder & CEO** at **[Swipergy GmbH](https://swipergy.com)** - AI-native software engineering: transforming enterprises and the public sector for the AI era
-- 🏗️ **Software Architect** - designing systems that are meant to last, not just to ship
-- 🅰️ **Angular enthusiast** - strongly typed, reactive, and unapologetic about it
+- 🚀 **Serial Entrepreneur** - building and growing companies
+- 🧭 **Fractional Executive** - stepping in as a part-time executive where teams need senior servant leadership
 - 🔐 **Ethical Hacker & Security Researcher** - finding vulnerabilities before the wrong people do
 
 ## 🧰 Tech I enjoy
