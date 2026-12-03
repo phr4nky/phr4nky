@@ -46,6 +46,9 @@ Responsible disclosure only. If I found something in your stack, you'll hear it 
 Published advisories:
 
 - **[thymianofficial/thymian](https://github.com/thymianofficial/thymian)** - [GHSA-w6vc-hxc8-68g7](https://github.com/thymianofficial/thymian/security/advisories/GHSA-w6vc-hxc8-68g7) (high): the WebSocket proxy plugin did not enforce its per-plugin token and listened on all interfaces without an Origin check
+- **[opf/openproject](https://github.com/opf/openproject)** - [GHSA-hxxx-g3gp-2mmx](https://github.com/opf/openproject/security/advisories/GHSA-hxxx-g3gp-2mmx) (high): the repository URL check accepted relative paths, so a project admin could run commands on the server through an attacker-written git directory
+- **[opf/openproject](https://github.com/opf/openproject)** - [GHSA-95w7-p5jc-mq6w](https://github.com/opf/openproject/security/advisories/GHSA-95w7-p5jc-mq6w) (medium): with enforced 2FA, a stale session flag let an attacker who knew a password register their own 2FA device for the victim and log in
+- **[opf/openproject](https://github.com/opf/openproject)** - [GHSA-ppmw-74cv-cr98](https://github.com/opf/openproject/security/advisories/GHSA-ppmw-74cv-cr98) (medium): `edit_own_work_package_comments` (Reader role) allowed deleting and adding attachments on other users' work package comments
 - **[ba-itsys/keycloak-extension-bundid](https://github.com/ba-itsys/keycloak-extension-bundid)** - [GHSA-3r3j-mx23-j5jj](https://github.com/ba-itsys/keycloak-extension-bundid/security/advisories/GHSA-3r3j-mx23-j5jj) (low): a race condition in `BundIdProtocolMapper` leaked identity claims across users
 
 ## 🤝 Open source contributions 2026
