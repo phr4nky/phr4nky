@@ -97,5 +97,6 @@ Merged upstream:
 Fixed upstream from my reports:
 
 - **[openai/openai-go](https://github.com/openai/openai-go)** - [preserve `bytes.Reader` offsets across request retries](https://github.com/openai/openai-go/pull/1384), from my reproduction and fix suggestion in [#1260](https://github.com/openai/openai-go/issues/1260)
+- **[openai/openai-go](https://github.com/openai/openai-go)** - [wait out `Retry-After` past the per-attempt timeout](https://github.com/openai/openai-go/pull/1385), from my report, fix and regression tests in [#1258](https://github.com/openai/openai-go/issues/1258)
 - **[openai/terraform-provider-openai](https://github.com/openai/terraform-provider-openai)** - [preserve project model permissions on destroy](https://github.com/openai/terraform-provider-openai/pull/190)
 - **[aws-samples/aws-site-to-site-vpn-private-ip-vpn](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn)** - [remove account-wide S3 access from the test instance role](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn/pull/20), reported through the AWS Vulnerability Disclosure Program
