@@ -93,3 +93,9 @@ Merged upstream:
 - **[meta/buck2](https://github.com/meta/buck2)** - [extract `exploded_zip` symlinks whose directory has no entry](https://github.com/meta/buck2/pull/1673)
 - **[rust-lang/cargo](https://github.com/rust-lang/cargo)** - [don't double count hardlinks when actually cleaning](https://github.com/rust-lang/cargo/pull/17805)
 - **[rust-lang/cargo](https://github.com/rust-lang/cargo)** - [skip a UTF-8 BOM before parsing the frontmatter of a cargo script](https://github.com/rust-lang/cargo/pull/17806)
+
+Fixed upstream from my reports:
+
+- **[openai/openai-go](https://github.com/openai/openai-go)** - [preserve `bytes.Reader` offsets across request retries](https://github.com/openai/openai-go/pull/1384), from my reproduction and fix suggestion in [#1260](https://github.com/openai/openai-go/issues/1260)
+- **[openai/terraform-provider-openai](https://github.com/openai/terraform-provider-openai)** - [preserve project model permissions on destroy](https://github.com/openai/terraform-provider-openai/pull/190)
+- **[aws-samples/aws-site-to-site-vpn-private-ip-vpn](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn)** - [remove account-wide S3 access from the test instance role](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn/pull/20), reported through the AWS Vulnerability Disclosure Program
