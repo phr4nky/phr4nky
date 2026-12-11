@@ -10,6 +10,13 @@ I build software, I break software, and I try to stay calm while doing both. �
 
 [Website](https://www.p4ck3tz.com) · [Email](mailto:g0t@p4ck3tz.com)
 
+## 🚀 My projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [phurax](https://github.com/phr4nky/phurax) | A cloud-native, security-first enterprise framework for Rust that AI agents love to work with | Rust · Apache-2.0 |
+| [agent-trace](https://github.com/phr4nky/agent-trace) | A local-first security trace recorder and forensic explorer for AI agents and MCP tool use | Rust · MIT · [v1.7.1](https://github.com/phr4nky/agent-trace/releases/tag/v1.7.1) |
+
 ## 🤝 Who I've helped
 
 **36 merged PRs · 4 fixes from my reports · 9 published security advisories · 13 repositories**
