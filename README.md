@@ -10,6 +10,24 @@ I build software, I break software, and I try to stay calm while doing both. �
 
 [Website](https://www.p4ck3tz.com) · [Email](mailto:g0t@p4ck3tz.com)
 
+<p align="center">
+  <b>Projects I've helped make safer and better</b>
+  <br><br>
+  <a href="https://github.com/meta/buck2"><img src="assets/logos/meta.png" alt="Meta · Buck2" title="Meta · Buck2" width="64" height="64"></a>
+  <a href="https://github.com/openai"><img src="assets/logos/openai.png" alt="OpenAI" title="OpenAI" width="64" height="64"></a>
+  <a href="https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn"><img src="assets/logos/aws.png" alt="AWS" title="AWS" width="64" height="64"></a>
+  <a href="https://github.com/angular/angular"><img src="assets/logos/angular.png" alt="Angular" title="Angular" width="64" height="64"></a>
+  <a href="https://github.com/rust-lang/cargo"><img src="assets/logos/rust-lang.png" alt="Rust · Cargo" title="Rust · Cargo" width="64" height="64"></a>
+  <a href="https://github.com/ruby/ruby"><img src="assets/logos/ruby.png" alt="Ruby" title="Ruby" width="64" height="64"></a>
+  <br>
+  <a href="https://github.com/quarkusio/quarkus"><img src="assets/logos/quarkusio.png" alt="Quarkus" title="Quarkus" width="64" height="64"></a>
+  <a href="https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt"><img src="assets/logos/eu-digital-identity-wallet.png" alt="EU Digital Identity Wallet" title="EU Digital Identity Wallet" width="64" height="64"></a>
+  <a href="https://github.com/coralogix/ng-native"><img src="assets/logos/coralogix.png" alt="Coralogix · ng-native" title="Coralogix · ng-native" width="64" height="64"></a>
+  <a href="https://github.com/opf/openproject"><img src="assets/logos/opf.png" alt="OpenProject" title="OpenProject" width="64" height="64"></a>
+  <a href="https://github.com/ba-itsys/keycloak-extension-bundid"><img src="assets/logos/ba-itsys.png" alt="BundID · Keycloak extension" title="BundID · Keycloak extension" width="64" height="64"></a>
+  <a href="https://github.com/thymianofficial/thymian"><img src="assets/logos/thymianofficial.png" alt="Thymian" title="Thymian" width="64" height="64"></a>
+</p>
+
 ## 🚀 My projects
 
 | Project | What it is | Stack |
