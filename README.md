@@ -8,6 +8,8 @@ I build software, I break software, and I try to stay calm while doing both. �
 
 **Serial Entrepreneur · Fractional Executive · Ethical Hacker & Security Researcher**
 
+📍 Germany, Erlangen Area
+
 [Website](https://www.p4ck3tz.com) · [Email](mailto:g0t@p4ck3tz.com)
 
 <p align="center">
