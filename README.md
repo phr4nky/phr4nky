@@ -39,7 +39,7 @@ I build software, I break software, and I try to stay calm while doing both. �
 
 ## 🤝 Who I've helped
 
-**36 merged PRs · 4 fixes from my reports · 9 published security advisories · 13 repositories**
+**36 merged PRs · 24 PRs in review · 4 fixes from my reports · 9 published security advisories · 13 repositories**
 
 ### Open source contributions (2026)
 
@@ -52,6 +52,23 @@ I build software, I break software, and I try to stay calm while doing both. �
 | <img src="assets/logos/rust-lang.png" alt="" width="20" height="20" align="center"> [Rust · Cargo](https://github.com/rust-lang/cargo) | Disk accounting and script parsing | [#17805](https://github.com/rust-lang/cargo/pull/17805), [#17806](https://github.com/rust-lang/cargo/pull/17806) |
 | <img src="assets/logos/quarkusio.png" alt="" width="20" height="20" align="center"> [Quarkus](https://github.com/quarkusio/quarkus) | Qute template condition evaluation | [#58416](https://github.com/quarkusio/quarkus/pull/58416) |
 | <img src="assets/logos/eu-digital-identity-wallet.png" alt="" width="20" height="20" align="center"> [EU Digital Identity Wallet](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt) | OpenID4VP verification and error handling | [#534](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/534), [#538](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/538), [#544](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/544) |
+
+### In review
+
+| Organization / Project | Impact | Open PRs |
+| --- | --- | --- |
+| <img src="assets/logos/meta.png" alt="" width="20" height="20" align="center"> [Meta · FBOSS](https://github.com/meta/fboss) | DHCP, IPv6 neighbor discovery, LLDP, LACP and GCC builds | [#2062](https://github.com/meta/fboss/pull/2062), [#2063](https://github.com/meta/fboss/pull/2063), [#2064](https://github.com/meta/fboss/pull/2064), [#2065](https://github.com/meta/fboss/pull/2065), [#2066](https://github.com/meta/fboss/pull/2066), [#2067](https://github.com/meta/fboss/pull/2067), [#2068](https://github.com/meta/fboss/pull/2068), [#2069](https://github.com/meta/fboss/pull/2069), [#2070](https://github.com/meta/fboss/pull/2070) |
+| <img src="assets/logos/meta.png" alt="" width="20" height="20" align="center"> [Meta · Buck2](https://github.com/meta/buck2) | JS workers, javac and Kotlin arguments, Starlark float formatting | [#1676](https://github.com/meta/buck2/pull/1676), [#1677](https://github.com/meta/buck2/pull/1677), [#1683](https://github.com/meta/buck2/pull/1683), [#1684](https://github.com/meta/buck2/pull/1684) |
+| <img src="assets/logos/rust-lang.png" alt="" width="20" height="20" align="center"> [Rust · Cargo](https://github.com/rust-lang/cargo) | Dep-info paths and rebuild tracking | [#17807](https://github.com/rust-lang/cargo/pull/17807), [#17808](https://github.com/rust-lang/cargo/pull/17808) |
+| <img src="assets/logos/rust-lang.png" alt="" width="20" height="20" align="center"> [Rust](https://github.com/rust-lang/rust) | Process spawning on Apple platforms | [#166895](https://github.com/rust-lang/rust/pull/166895) |
+| <img src="assets/logos/openjdk.png" alt="" width="20" height="20" align="center"> [OpenJDK](https://github.com/openjdk/jdk) | HttpClient Alt-Svc handling for HTTP/3 | [#34310](https://github.com/openjdk/jdk/pull/34310) |
+| <img src="assets/logos/npm.png" alt="" width="20" height="20" align="center"> [npm · CLI](https://github.com/npm/cli) | Tarball integrity with linked installs | [#10361](https://github.com/npm/cli/pull/10361) |
+| <img src="assets/logos/graphql.png" alt="" width="20" height="20" align="center"> [GraphQL · graphql-js](https://github.com/graphql/graphql-js) | Valid SDL from custom scalar defaults | [#5153](https://github.com/graphql/graphql-js/pull/5153) |
+| <img src="assets/logos/angular.png" alt="" width="20" height="20" align="center"> [Angular](https://github.com/angular/angular) | Attribute bindings inside ICU cases | [#72038](https://github.com/angular/angular/pull/72038) |
+| <img src="assets/logos/coralogix.png" alt="" width="20" height="20" align="center"> [Coralogix · ng-native](https://github.com/coralogix/ng-native) | Recursive tree navigation | [#2176](https://github.com/coralogix/ng-native/pull/2176) |
+| <img src="assets/logos/ruby.png" alt="" width="20" height="20" align="center"> [Ruby · resolv](https://github.com/ruby/resolv) | Case-insensitive hosts file lookups | [#174](https://github.com/ruby/resolv/pull/174) |
+| <img src="assets/logos/governikus.png" alt="" width="20" height="20" align="center"> [Governikus · AusweisApp](https://github.com/Governikus/AusweisApp) | Brute-force limit for remote card reader pairing | [#74](https://github.com/Governikus/AusweisApp/pull/74) |
+| <img src="assets/logos/teslamotors.png" alt="" width="20" height="20" align="center"> [Tesla · vehicle-command](https://github.com/teslamotors/vehicle-command) | Session encryption and signing errors | [#543](https://github.com/teslamotors/vehicle-command/pull/543) |
 
 ### Fixes from my reports
 
