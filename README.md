@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/phr4nky-logo.png" alt="phr4nky" width="480">
-</p>
-
 # Hey, I'm Frank "phr4nky" Kuhn 👋
 
 I build software, I break software, and I try to stay calm while doing both. 🧘
