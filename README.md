@@ -6,7 +6,9 @@
 
 I build software, I break software, and I try to stay calm while doing both. 🧘
 
-**Serial Entrepreneur · Fractional Executive · Ethical Hacker & Security Researcher**
+**Serial Entrepreneur · Technology & Security Executive · Ethical Hacker & Security Researcher**
+
+When a company's technology grows faster than its security, I close the gap. I build and lead the tech and security teams that keep it safe, and I hunt down vulnerabilities in the software it runs on and get them fixed at the source, before attackers find them.
 
 📍 Germany, Erlangen Area
 
