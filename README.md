@@ -37,7 +37,7 @@ When a company's technology grows faster than its security, I close the gap. I b
 
 ## 🤝 Who I've helped
 
-**39 merged PRs · 21 PRs in review · 4 fixes from my reports · 9 published security advisories · 13 repositories**
+**39 merged PRs · 21 PRs in review · 4 fixes from my reports · 10 published security advisories · 13 repositories**
 
 ### Open source contributions (2026)
 
@@ -78,7 +78,7 @@ When a company's technology grows faster than its security, I close the gap. I b
 
 | Project | Impact | Published advisories |
 | --- | --- | --- |
-| <img src="assets/logos/opf.png" alt="" width="20" height="20" align="center"> [OpenProject](https://github.com/opf/openproject) | Command execution, 2FA and access control | [GHSA-hxxx-g3gp-2mmx](https://github.com/opf/openproject/security/advisories/GHSA-hxxx-g3gp-2mmx) (high), [GHSA-95w7-p5jc-mq6w](https://github.com/opf/openproject/security/advisories/GHSA-95w7-p5jc-mq6w) (medium), [GHSA-ppmw-74cv-cr98](https://github.com/opf/openproject/security/advisories/GHSA-ppmw-74cv-cr98) (medium) |
+| <img src="assets/logos/opf.png" alt="" width="20" height="20" align="center"> [OpenProject](https://github.com/opf/openproject) | Command execution, 2FA and access control | [GHSA-hxxx-g3gp-2mmx](https://github.com/opf/openproject/security/advisories/GHSA-hxxx-g3gp-2mmx) (high), [GHSA-57r9-3hm7-9p73](https://github.com/opf/openproject/security/advisories/GHSA-57r9-3hm7-9p73) (high), [GHSA-95w7-p5jc-mq6w](https://github.com/opf/openproject/security/advisories/GHSA-95w7-p5jc-mq6w) (medium), [GHSA-ppmw-74cv-cr98](https://github.com/opf/openproject/security/advisories/GHSA-ppmw-74cv-cr98) (medium) |
 | <img src="assets/logos/ba-itsys.png" alt="" width="20" height="20" align="center"> [BundID · Keycloak extension](https://github.com/ba-itsys/keycloak-extension-bundid) | Assurance validation and identity isolation | [GHSA-qvw5-q34g-j7p2](https://github.com/ba-itsys/keycloak-extension-bundid/security/advisories/GHSA-qvw5-q34g-j7p2) (medium), [GHSA-3r3j-mx23-j5jj](https://github.com/ba-itsys/keycloak-extension-bundid/security/advisories/GHSA-3r3j-mx23-j5jj) (low) |
 | <img src="assets/logos/thymianofficial.png" alt="" width="20" height="20" align="center"> [Thymian](https://github.com/thymianofficial/thymian) | Proxy authentication, credential exposure and unsafe reference resolution | [GHSA-w6vc-hxc8-68g7](https://github.com/thymianofficial/thymian/security/advisories/GHSA-w6vc-hxc8-68g7) (high), [GHSA-cmr7-574j-rm57](https://github.com/thymianofficial/thymian/security/advisories/GHSA-cmr7-574j-rm57) (high), [GHSA-m3jg-q4h4-hxv6](https://github.com/thymianofficial/thymian/security/advisories/GHSA-m3jg-q4h4-hxv6) (medium), [GHSA-mfg6-jmhf-7cmh](https://github.com/thymianofficial/thymian/security/advisories/GHSA-mfg6-jmhf-7cmh) (medium) |
 
