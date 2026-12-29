@@ -21,6 +21,7 @@ When a company's technology grows faster than its security, I close the gap. I b
   <a href="https://github.com/ruby/ruby"><img src="assets/logos/ruby.png" alt="Ruby" title="Ruby" width="64" height="64"></a>
   <br>
   <a href="https://github.com/quarkusio/quarkus"><img src="assets/logos/quarkusio.png" alt="Quarkus" title="Quarkus" width="64" height="64"></a>
+  <a href="https://github.com/graphql/graphql-js"><img src="assets/logos/graphql.png" alt="GraphQL · graphql-js" title="GraphQL · graphql-js" width="64" height="64"></a>
   <a href="https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt"><img src="assets/logos/eu-digital-identity-wallet.png" alt="EU Digital Identity Wallet" title="EU Digital Identity Wallet" width="64" height="64"></a>
   <a href="https://github.com/coralogix/ng-native"><img src="assets/logos/coralogix.png" alt="Coralogix · ng-native" title="Coralogix · ng-native" width="64" height="64"></a>
   <a href="https://github.com/opf/openproject"><img src="assets/logos/opf.png" alt="OpenProject" title="OpenProject" width="64" height="64"></a>
@@ -37,7 +38,7 @@ When a company's technology grows faster than its security, I close the gap. I b
 
 ## 🤝 Who I've helped
 
-**39 merged PRs · 21 PRs in review · 4 fixes from my reports · 10 published security advisories · 13 repositories**
+**40 merged PRs · 20 PRs in review · 5 fixes from my reports · 10 published security advisories · 14 repositories**
 
 ### Open source contributions (2026)
 
@@ -50,6 +51,7 @@ When a company's technology grows faster than its security, I close the gap. I b
 | <img src="assets/logos/rust-lang.png" alt="" width="20" height="20" align="center"> [Rust · Cargo](https://github.com/rust-lang/cargo) | Disk accounting and script parsing | [#17805](https://github.com/rust-lang/cargo/pull/17805), [#17806](https://github.com/rust-lang/cargo/pull/17806) |
 | <img src="assets/logos/quarkusio.png" alt="" width="20" height="20" align="center"> [Quarkus](https://github.com/quarkusio/quarkus) | Qute template condition evaluation | [#58416](https://github.com/quarkusio/quarkus/pull/58416) |
 | <img src="assets/logos/eu-digital-identity-wallet.png" alt="" width="20" height="20" align="center"> [EU Digital Identity Wallet](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt) | OpenID4VP verification and error handling | [#534](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/534), [#538](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/538), [#544](https://github.com/eu-digital-identity-wallet/eudi-lib-jvm-openid4vp-kt/pull/544) |
+| <img src="assets/logos/graphql.png" alt="" width="20" height="20" align="center"> [GraphQL · graphql-js](https://github.com/graphql/graphql-js) | Valid SDL from custom scalar defaults | [#5153](https://github.com/graphql/graphql-js/pull/5153) |
 
 ### In review
 
@@ -61,7 +63,6 @@ When a company's technology grows faster than its security, I close the gap. I b
 | <img src="assets/logos/rust-lang.png" alt="" width="20" height="20" align="center"> [Rust](https://github.com/rust-lang/rust) | Process spawning on Apple platforms | [#166895](https://github.com/rust-lang/rust/pull/166895) |
 | <img src="assets/logos/openjdk.png" alt="" width="20" height="20" align="center"> [OpenJDK](https://github.com/openjdk/jdk) | HttpClient Alt-Svc handling for HTTP/3 | [#34310](https://github.com/openjdk/jdk/pull/34310) |
 | <img src="assets/logos/npm.png" alt="" width="20" height="20" align="center"> [npm · CLI](https://github.com/npm/cli) | Tarball integrity with linked installs | [#10361](https://github.com/npm/cli/pull/10361) |
-| <img src="assets/logos/graphql.png" alt="" width="20" height="20" align="center"> [GraphQL · graphql-js](https://github.com/graphql/graphql-js) | Valid SDL from custom scalar defaults | [#5153](https://github.com/graphql/graphql-js/pull/5153) |
 | <img src="assets/logos/ruby.png" alt="" width="20" height="20" align="center"> [Ruby · resolv](https://github.com/ruby/resolv) | Case-insensitive hosts file lookups | [#174](https://github.com/ruby/resolv/pull/174) |
 | <img src="assets/logos/governikus.png" alt="" width="20" height="20" align="center"> [Governikus · AusweisApp](https://github.com/Governikus/AusweisApp) | Brute-force limit for remote card reader pairing | [#74](https://github.com/Governikus/AusweisApp/pull/74) |
 | <img src="assets/logos/teslamotors.png" alt="" width="20" height="20" align="center"> [Tesla · vehicle-command](https://github.com/teslamotors/vehicle-command) | Session encryption and signing errors | [#543](https://github.com/teslamotors/vehicle-command/pull/543) |
@@ -71,7 +72,7 @@ When a company's technology grows faster than its security, I close the gap. I b
 | Organization / Project | Impact | Upstream fixes |
 | --- | --- | --- |
 | <img src="assets/logos/openai.png" alt="" width="20" height="20" align="center"> [OpenAI · Go SDK](https://github.com/openai/openai-go) | HTTP retries and request-body handling | [#1384](https://github.com/openai/openai-go/pull/1384) [(report #1260)](https://github.com/openai/openai-go/issues/1260), [#1385](https://github.com/openai/openai-go/pull/1385) [(report #1258)](https://github.com/openai/openai-go/issues/1258) |
-| <img src="assets/logos/openai.png" alt="" width="20" height="20" align="center"> [OpenAI · Terraform provider](https://github.com/openai/terraform-provider-openai) | Project model permissions | [#190](https://github.com/openai/terraform-provider-openai/pull/190) |
+| <img src="assets/logos/openai.png" alt="" width="20" height="20" align="center"> [OpenAI · Terraform provider](https://github.com/openai/terraform-provider-openai) | Project model permissions and duplicate objects after create retries | [#190](https://github.com/openai/terraform-provider-openai/pull/190) [(report #157)](https://github.com/openai/terraform-provider-openai/issues/157), [#213](https://github.com/openai/terraform-provider-openai/pull/213) [(report #156)](https://github.com/openai/terraform-provider-openai/issues/156) |
 | <img src="assets/logos/aws.png" alt="" width="20" height="20" align="center"> [AWS · VPN sample](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn) | Least-privilege IAM (AWS VDP) | [#20](https://github.com/aws-samples/aws-site-to-site-vpn-private-ip-vpn/pull/20) |
 
 ### Responsible disclosure
