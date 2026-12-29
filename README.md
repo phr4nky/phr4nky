@@ -34,6 +34,7 @@ When a company's technology grows faster than its security, I close the gap. I b
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [phurax](https://github.com/phr4nky/phurax) | A cloud-native, security-first enterprise framework for Rust that AI agents love to work with | Rust · Apache-2.0 |
+| [cassia](https://github.com/phr4nky/cassia) | An HTTP conformance framework that checks APIs against the HTTP RFCs and their OpenAPI description, in `cargo test`, live or from recorded traffic | Rust · MIT |
 | [agent-trace](https://github.com/phr4nky/agent-trace) | A local-first security trace recorder and forensic explorer for AI agents and MCP tool use | Rust · MIT · [v1.7.1](https://github.com/phr4nky/agent-trace/releases/tag/v1.7.1) |
 
 ## 🤝 Who I've helped
